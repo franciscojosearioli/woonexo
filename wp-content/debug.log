@@ -1,0 +1,88 @@
+[16-Apr-2026 12:11:16 UTC] Automatic updates starting...
+[16-Apr-2026 12:11:17 UTC]   Automatic plugin updates starting...
+[16-Apr-2026 12:11:17 UTC]   Automatic plugin updates complete.
+[16-Apr-2026 12:11:18 UTC] Automatic updates complete.
+[17-Apr-2026 14:33:51 UTC] Automatic updates starting...
+[17-Apr-2026 14:33:51 UTC]   Automatic plugin updates starting...
+[17-Apr-2026 14:33:51 UTC]   Automatic plugin updates complete.
+[17-Apr-2026 14:33:51 UTC] Automatic updates complete.
+[05-May-2026 10:48:55 UTC] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\xampp\htdocs\woonexo\wp-includes\Requests\src\Transport\Curl.php on line 510
+[05-May-2026 10:48:58 UTC] PHP Notice:  La función _load_textdomain_just_in_time fue llamada <strong>de forma incorrecta</strong>. La carga de la traducción para el dominio <code>woocommerce</code> se activó demasiado pronto. Esto suele ser un indicador de que algún código del plugin o tema se ejecuta demasiado pronto. Las traducciones deberían cargarse en la acción <code>init</code> o más tarde. Visitá <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Depuración en WordPress</a> para más información. (Este mensaje se agregó en la versión 6.7.0.) in C:\xampp\htdocs\woonexo\wp-includes\functions.php on line 6131
+[05-May-2026 10:50:50 UTC] Automatic updates starting...
+[05-May-2026 10:50:51 UTC]   Automatic plugin updates starting...
+[05-May-2026 10:50:51 UTC]   Automatic plugin updates complete.
+[05-May-2026 10:50:53 UTC] Automatic updates complete.
+[06-May-2026 09:42:34 UTC] Automatic updates starting...
+[06-May-2026 09:42:35 UTC]   Automatic plugin updates starting...
+[06-May-2026 09:42:35 UTC]   Automatic plugin updates complete.
+[06-May-2026 09:42:36 UTC] Automatic updates complete.
+[06-May-2026 11:01:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ERPWooPro\Admin\AdminMenu::register_license_page() in C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\includes\Core.php:54
+Stack trace:
+#0 C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\includes\Core.php(35): ERPWooPro\Core->boot_admin()
+#1 C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\erp-woocommerce-pro.php(71): ERPWooPro\Core->boot()
+#2 C:\xampp\htdocs\woonexo\wp-includes\class-wp-hook.php(341): ERPWooPro\{closure}('')
+#3 C:\xampp\htdocs\woonexo\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#4 C:\xampp\htdocs\woonexo\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#5 C:\xampp\htdocs\woonexo\wp-settings.php(593): do_action('plugins_loaded')
+#6 C:\xampp\htdocs\woonexo\wp-config.php(105): require_once('C:\\xampp\\htdocs...')
+#7 C:\xampp\htdocs\woonexo\wp-load.php(50): require_once('C:\\xampp\\htdocs...')
+#8 C:\xampp\htdocs\woonexo\wp-admin\admin.php(35): require_once('C:\\xampp\\htdocs...')
+#9 {main}
+  thrown in C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\includes\Core.php on line 54
+[06-May-2026 11:01:04 UTC] PHP Notice:  La función _load_textdomain_just_in_time fue llamada <strong>de forma incorrecta</strong>. La carga de la traducción para el dominio <code>woocommerce</code> se activó demasiado pronto. Esto suele ser un indicador de que algún código del plugin o tema se ejecuta demasiado pronto. Las traducciones deberían cargarse en la acción <code>init</code> o más tarde. Visitá <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Depuración en WordPress</a> para más información. (Este mensaje se agregó en la versión 6.7.0.) in C:\xampp\htdocs\woonexo\wp-includes\functions.php on line 6131
+[06-May-2026 11:01:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ERPWooPro\Admin\AdminMenu::register_license_page() in C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\includes\Core.php:54
+Stack trace:
+#0 C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\includes\Core.php(35): ERPWooPro\Core->boot_admin()
+#1 C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\erp-woocommerce-pro.php(71): ERPWooPro\Core->boot()
+#2 C:\xampp\htdocs\woonexo\wp-includes\class-wp-hook.php(341): ERPWooPro\{closure}('')
+#3 C:\xampp\htdocs\woonexo\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#4 C:\xampp\htdocs\woonexo\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#5 C:\xampp\htdocs\woonexo\wp-settings.php(593): do_action('plugins_loaded')
+#6 C:\xampp\htdocs\woonexo\wp-config.php(105): require_once('C:\\xampp\\htdocs...')
+#7 C:\xampp\htdocs\woonexo\wp-load.php(50): require_once('C:\\xampp\\htdocs...')
+#8 C:\xampp\htdocs\woonexo\wp-admin\admin.php(35): require_once('C:\\xampp\\htdocs...')
+#9 {main}
+  thrown in C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\includes\Core.php on line 54
+[06-May-2026 11:01:07 UTC] PHP Notice:  La función _load_textdomain_just_in_time fue llamada <strong>de forma incorrecta</strong>. La carga de la traducción para el dominio <code>woocommerce</code> se activó demasiado pronto. Esto suele ser un indicador de que algún código del plugin o tema se ejecuta demasiado pronto. Las traducciones deberían cargarse en la acción <code>init</code> o más tarde. Visitá <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Depuración en WordPress</a> para más información. (Este mensaje se agregó en la versión 6.7.0.) in C:\xampp\htdocs\woonexo\wp-includes\functions.php on line 6131
+[06-May-2026 11:01:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ERPWooPro\Admin\AdminMenu::register_license_page() in C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\includes\Core.php:54
+Stack trace:
+#0 C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\includes\Core.php(35): ERPWooPro\Core->boot_admin()
+#1 C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\erp-woocommerce-pro.php(71): ERPWooPro\Core->boot()
+#2 C:\xampp\htdocs\woonexo\wp-includes\class-wp-hook.php(341): ERPWooPro\{closure}('')
+#3 C:\xampp\htdocs\woonexo\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#4 C:\xampp\htdocs\woonexo\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#5 C:\xampp\htdocs\woonexo\wp-settings.php(593): do_action('plugins_loaded')
+#6 C:\xampp\htdocs\woonexo\wp-config.php(105): require_once('C:\\xampp\\htdocs...')
+#7 C:\xampp\htdocs\woonexo\wp-load.php(50): require_once('C:\\xampp\\htdocs...')
+#8 C:\xampp\htdocs\woonexo\wp-admin\admin.php(35): require_once('C:\\xampp\\htdocs...')
+#9 {main}
+  thrown in C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\includes\Core.php on line 54
+[06-May-2026 11:01:10 UTC] PHP Notice:  La función _load_textdomain_just_in_time fue llamada <strong>de forma incorrecta</strong>. La carga de la traducción para el dominio <code>woocommerce</code> se activó demasiado pronto. Esto suele ser un indicador de que algún código del plugin o tema se ejecuta demasiado pronto. Las traducciones deberían cargarse en la acción <code>init</code> o más tarde. Visitá <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Depuración en WordPress</a> para más información. (Este mensaje se agregó en la versión 6.7.0.) in C:\xampp\htdocs\woonexo\wp-includes\functions.php on line 6131
+[06-May-2026 11:01:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ERPWooPro\Admin\AdminMenu::register_license_page() in C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\includes\Core.php:54
+Stack trace:
+#0 C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\includes\Core.php(35): ERPWooPro\Core->boot_admin()
+#1 C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\erp-woocommerce-pro.php(71): ERPWooPro\Core->boot()
+#2 C:\xampp\htdocs\woonexo\wp-includes\class-wp-hook.php(341): ERPWooPro\{closure}('')
+#3 C:\xampp\htdocs\woonexo\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#4 C:\xampp\htdocs\woonexo\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#5 C:\xampp\htdocs\woonexo\wp-settings.php(593): do_action('plugins_loaded')
+#6 C:\xampp\htdocs\woonexo\wp-config.php(105): require_once('C:\\xampp\\htdocs...')
+#7 C:\xampp\htdocs\woonexo\wp-load.php(50): require_once('C:\\xampp\\htdocs...')
+#8 C:\xampp\htdocs\woonexo\wp-admin\admin.php(35): require_once('C:\\xampp\\htdocs...')
+#9 {main}
+  thrown in C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\includes\Core.php on line 54
+[06-May-2026 11:01:14 UTC] PHP Notice:  La función _load_textdomain_just_in_time fue llamada <strong>de forma incorrecta</strong>. La carga de la traducción para el dominio <code>woocommerce</code> se activó demasiado pronto. Esto suele ser un indicador de que algún código del plugin o tema se ejecuta demasiado pronto. Las traducciones deberían cargarse en la acción <code>init</code> o más tarde. Visitá <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Depuración en WordPress</a> para más información. (Este mensaje se agregó en la versión 6.7.0.) in C:\xampp\htdocs\woonexo\wp-includes\functions.php on line 6131
+[06-May-2026 11:01:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method ERPWooPro\Admin\AdminMenu::register_license_page() in C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\includes\Core.php:54
+Stack trace:
+#0 C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\includes\Core.php(35): ERPWooPro\Core->boot_admin()
+#1 C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\erp-woocommerce-pro.php(71): ERPWooPro\Core->boot()
+#2 C:\xampp\htdocs\woonexo\wp-includes\class-wp-hook.php(341): ERPWooPro\{closure}('')
+#3 C:\xampp\htdocs\woonexo\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#4 C:\xampp\htdocs\woonexo\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#5 C:\xampp\htdocs\woonexo\wp-settings.php(593): do_action('plugins_loaded')
+#6 C:\xampp\htdocs\woonexo\wp-config.php(105): require_once('C:\\xampp\\htdocs...')
+#7 C:\xampp\htdocs\woonexo\wp-load.php(50): require_once('C:\\xampp\\htdocs...')
+#8 C:\xampp\htdocs\woonexo\wp-admin\admin.php(35): require_once('C:\\xampp\\htdocs...')
+#9 {main}
+  thrown in C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\includes\Core.php on line 54
+[06-May-2026 11:01:15 UTC] PHP Notice:  La función _load_textdomain_just_in_time fue llamada <strong>de forma incorrecta</strong>. La carga de la traducción para el dominio <code>woocommerce</code> se activó demasiado pronto. Esto suele ser un indicador de que algún código del plugin o tema se ejecuta demasiado pronto. Las traducciones deberían cargarse en la acción <code>init</code> o más tarde. Visitá <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Depuración en WordPress</a> para más información. (Este mensaje se agregó en la versión 6.7.0.) in C:\xampp\htdocs\woonexo\wp-includes\functions.php on line 6131
