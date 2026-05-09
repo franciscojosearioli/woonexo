@@ -86,3 +86,70 @@ Stack trace:
 #9 {main}
   thrown in C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\includes\Core.php on line 54
 [06-May-2026 11:01:15 UTC] PHP Notice:  La función _load_textdomain_just_in_time fue llamada <strong>de forma incorrecta</strong>. La carga de la traducción para el dominio <code>woocommerce</code> se activó demasiado pronto. Esto suele ser un indicador de que algún código del plugin o tema se ejecuta demasiado pronto. Las traducciones deberían cargarse en la acción <code>init</code> o más tarde. Visitá <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Depuración en WordPress</a> para más información. (Este mensaje se agregó en la versión 6.7.0.) in C:\xampp\htdocs\woonexo\wp-includes\functions.php on line 6131
+[09-May-2026 19:50:03 UTC] Automatic updates starting...
+[09-May-2026 19:50:04 UTC]   Automatic plugin updates starting...
+[09-May-2026 19:50:04 UTC]   Automatic plugin updates complete.
+[09-May-2026 19:50:05 UTC] Automatic updates complete.
+[09-May-2026 20:25:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function wc_get_product_type() in C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\templates\products.php:65
+Stack trace:
+#0 C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\includes\Admin\AdminMenu.php(153): include()
+#1 C:\xampp\htdocs\woonexo\wp-includes\class-wp-hook.php(341): ERPWooPro\Admin\AdminMenu->render_module_page('')
+#2 C:\xampp\htdocs\woonexo\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#3 C:\xampp\htdocs\woonexo\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#4 C:\xampp\htdocs\woonexo\wp-admin\admin.php(264): do_action('erp-pro_page_er...')
+#5 {main}
+  thrown in C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\templates\products.php on line 65
+[09-May-2026 20:25:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function wc_get_product_type() in C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\templates\products.php:65
+Stack trace:
+#0 C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\includes\Admin\AdminMenu.php(153): include()
+#1 C:\xampp\htdocs\woonexo\wp-includes\class-wp-hook.php(341): ERPWooPro\Admin\AdminMenu->render_module_page('')
+#2 C:\xampp\htdocs\woonexo\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#3 C:\xampp\htdocs\woonexo\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#4 C:\xampp\htdocs\woonexo\wp-admin\admin.php(264): do_action('erp-pro_page_er...')
+#5 {main}
+  thrown in C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\templates\products.php on line 65
+[09-May-2026 20:26:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function wc_get_product_type() in C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\templates\products.php:65
+Stack trace:
+#0 C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\includes\Admin\AdminMenu.php(153): include()
+#1 C:\xampp\htdocs\woonexo\wp-includes\class-wp-hook.php(341): ERPWooPro\Admin\AdminMenu->render_module_page('')
+#2 C:\xampp\htdocs\woonexo\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#3 C:\xampp\htdocs\woonexo\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#4 C:\xampp\htdocs\woonexo\wp-admin\admin.php(264): do_action('erp-pro_page_er...')
+#5 {main}
+  thrown in C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\templates\products.php on line 65
+[09-May-2026 20:27:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function wc_get_product_type() in C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\templates\products.php:65
+Stack trace:
+#0 C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\includes\Admin\AdminMenu.php(153): include()
+#1 C:\xampp\htdocs\woonexo\wp-includes\class-wp-hook.php(341): ERPWooPro\Admin\AdminMenu->render_module_page('')
+#2 C:\xampp\htdocs\woonexo\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#3 C:\xampp\htdocs\woonexo\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#4 C:\xampp\htdocs\woonexo\wp-admin\admin.php(264): do_action('erp-pro_page_er...')
+#5 {main}
+  thrown in C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\templates\products.php on line 65
+[09-May-2026 20:27:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function wc_get_product_type() in C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\templates\products.php:65
+Stack trace:
+#0 C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\includes\Admin\AdminMenu.php(153): include()
+#1 C:\xampp\htdocs\woonexo\wp-includes\class-wp-hook.php(341): ERPWooPro\Admin\AdminMenu->render_module_page('')
+#2 C:\xampp\htdocs\woonexo\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#3 C:\xampp\htdocs\woonexo\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#4 C:\xampp\htdocs\woonexo\wp-admin\admin.php(264): do_action('erp-pro_page_er...')
+#5 {main}
+  thrown in C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\templates\products.php on line 65
+[09-May-2026 20:28:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function wc_get_product_type() in C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\templates\products.php:65
+Stack trace:
+#0 C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\includes\Admin\AdminMenu.php(153): include()
+#1 C:\xampp\htdocs\woonexo\wp-includes\class-wp-hook.php(341): ERPWooPro\Admin\AdminMenu->render_module_page('')
+#2 C:\xampp\htdocs\woonexo\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#3 C:\xampp\htdocs\woonexo\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#4 C:\xampp\htdocs\woonexo\wp-admin\admin.php(264): do_action('erp-pro_page_er...')
+#5 {main}
+  thrown in C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\templates\products.php on line 65
+[09-May-2026 20:28:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function wc_get_product_type() in C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\templates\products.php:65
+Stack trace:
+#0 C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\includes\Admin\AdminMenu.php(153): include()
+#1 C:\xampp\htdocs\woonexo\wp-includes\class-wp-hook.php(341): ERPWooPro\Admin\AdminMenu->render_module_page('')
+#2 C:\xampp\htdocs\woonexo\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#3 C:\xampp\htdocs\woonexo\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#4 C:\xampp\htdocs\woonexo\wp-admin\admin.php(264): do_action('erp-pro_page_er...')
+#5 {main}
+  thrown in C:\xampp\htdocs\woonexo\wp-content\plugins\erp-woocommerce-pro\templates\products.php on line 65

@@ -46,7 +46,7 @@ $products = wc_get_products( $args );
                 <th><?php esc_html_e( 'SKU', 'erp-wc-pro' ); ?></th>
                 <th><?php esc_html_e( 'Stock', 'erp-wc-pro' ); ?></th>
                 <th><?php esc_html_e( 'Precio', 'erp-wc-pro' ); ?></th>
-                <th><?php esc_html_e( 'Tipo', 'erp-wc-pro' ); ?></th>
+                <th><?php esc_html_e( 'Descripcion', 'erp-wc-pro' ); ?></th>
               </tr>
             </thead>
             <tbody>
@@ -61,8 +61,8 @@ $products = wc_get_products( $args );
                     <td><?php echo esc_html( $product->get_name() ); ?></td>
                     <td><?php echo esc_html( $product->get_sku() ?: '—' ); ?></td>
                     <td><?php echo esc_html( $product->managing_stock() ? (string) $product->get_stock_quantity() : '—' ); ?></td>
-                    <td><?php echo esc_html( wc_price( $product->get_price() ) ); ?></td>
-                    <td><?php echo esc_html( wc_get_product_type( $product ) ); ?></td>
+                    <td><?php echo  wc_price( $product->get_price() ) ; ?></td>
+                    <td><?php echo esc_html( $product->get_description() ); ?></td>
                   </tr>
                 <?php endforeach; ?>
               <?php endif; ?>
